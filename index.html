@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vighnesh Sharma | RAW: Marketing Systems, Operations, Creative Thinking</title>
+  <meta name="description" content="Vighnesh Sharma, Operations Executive exploring the intersection of marketing systems, automation, and creative thinking. CRM automation, campaigns, dashboards, and discipline forged through competitive dance." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================= -->
+  <!-- 1. PRELOADER -->
+  <!-- ============================= -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__mark">
+      <img src="assets/logo-full-white-large.png" alt="RAW" class="preloader__logo-img" width="220" height="164" />
+      <svg class="preloader__ring-svg" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle class="preloader__ring" cx="110" cy="110" r="100" stroke="#01C16A" stroke-width="1.5" opacity="0.2"/>
+        <path class="preloader__path" d="M110 10 A100 100 0 0 1 210 110" stroke="#01C16A" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="preloader__bar"><span class="preloader__bar-fill"></span></div>
+  </div>
+
+  <!-- ============================= -->
+  <!-- 2. NAVBAR -->
+  <!-- ============================= -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner container">
+      <a href="#home" class="navbar__logo" aria-label="RAW home">
+        <img src="assets/wordmark-white-nav.png" alt="RAW" class="navbar__logo-img" width="130" height="41" />
+      </a>
+
+      <nav class="navbar__nav" id="navbarNav" aria-label="Primary">
+        <ul class="navbar__list">
+          <li><a href="#home" class="navbar__link is-active">Home</a></li>
+          <li><a href="#about" class="navbar__link">About</a></li>
+          <li><a href="#experience" class="navbar__link">Experience</a></li>
+          <li><a href="#skills" class="navbar__link">Skills</a></li>
+          <li><a href="#built" class="navbar__link">What I've Built</a></li>
+          <li><a href="#projects" class="navbar__link">Projects</a></li>
+          <li><a href="#achievements" class="navbar__link">Achievements</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="navbar__cta">Let's Connect</a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navbarNav">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile nav overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul class="mobile-nav__list">
+      <li><a href="#home" class="mobile-nav__link">Home</a></li>
+      <li><a href="#about" class="mobile-nav__link">About</a></li>
+      <li><a href="#experience" class="mobile-nav__link">Experience</a></li>
+      <li><a href="#skills" class="mobile-nav__link">Skills</a></li>
+      <li><a href="#built" class="mobile-nav__link">What I've Built</a></li>
+      <li><a href="#projects" class="mobile-nav__link">Projects</a></li>
+      <li><a href="#achievements" class="mobile-nav__link">Achievements</a></li>
+      <li><a href="#contact" class="mobile-nav__link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav__footer">
+      <span class="mobile-nav__tagline">Marketing Systems • Operations • Creative Thinking</span>
+    </div>
+  </div>
+
+  <main>
+
+  <!-- ============================= -->
+  <!-- 3. HERO -->
+  <!-- ============================= -->
+  <section class="hero" id="home">
+    <div class="hero__bg" aria-hidden="true">
+      <svg class="hero__flow" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <g class="hero__flow-lines" stroke="#01C16A" stroke-width="1" opacity="0.35">
+          <path d="M120 620 C 260 560, 300 460, 430 430" />
+          <path d="M430 430 C 540 405, 600 320, 720 260" />
+          <path d="M430 430 C 560 470, 640 560, 780 590" />
+          <path d="M720 260 C 830 220, 900 180, 1040 140" />
+          <path d="M780 590 C 900 610, 990 560, 1090 500" />
+          <path d="M720 260 C 800 300, 860 360, 960 380" />
+        </g>
+        <g class="hero__flow-nodes" fill="#01C16A">
+          <circle cx="120" cy="620" r="5" opacity="0.9" />
+          <circle cx="430" cy="430" r="7" />
+          <circle cx="720" cy="260" r="6" opacity="0.85" />
+          <circle cx="1040" cy="140" r="5" opacity="0.7" />
+          <circle cx="780" cy="590" r="6" opacity="0.85" />
+          <circle cx="1090" cy="500" r="4.5" opacity="0.7" />
+          <circle cx="960" cy="380" r="4.5" opacity="0.7" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="hero__eyebrow">
+          <span class="hero__eyebrow-dot"></span>
+          Vadodara, India • Operations Executive at Patterns
+        </p>
+
+        <h1 class="hero__headline">
+          I build the systems behind the campaign, so the front end can perform.
+        </h1>
+
+        <p class="hero__subhead">
+          Six months deep in CRM automation, paid ads, and landing pages for a US based
+          fund management client, built on a foundation of Python, SQL, and Power BI,
+          and a discipline for detail shaped by years of competitive dance.
+        </p>
+
+        <div class="hero__ctas">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="assets/Vighnesh_Sharma_Resume.pdf" class="btn btn--secondary" download>Download Resume</a>
+          <a href="#contact" class="btn btn--ghost">Let's Connect</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="148">0</span><span class="hero__stat-suffix">K+</span>
+            <span class="hero__stat-label">payroll records analyzed</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="89">0</span><span class="hero__stat-suffix">K+</span>
+            <span class="hero__stat-label">sales records dashboarded</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="6">0</span><span class="hero__stat-suffix">+</span>
+            <span class="hero__stat-label">platforms managed for one client</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="3">0</span><span class="hero__stat-suffix"></span>
+            <span class="hero__stat-label">live landing pages shipped</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__portrait">
+        <div class="hero__portrait-glow" aria-hidden="true"></div>
+        <div class="hero__portrait-frame">
+          <!-- Add your headshot: replace src with your own file, e.g. assets/headshot.jpg -->
+          <img src="assets/headshot.jpg" alt="Vighnesh Sharma" class="hero__portrait-img"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hero__portrait-placeholder">
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero__portrait-icon">
+              <circle cx="50" cy="36" r="18" stroke="currentColor" stroke-width="2.5" />
+              <path d="M14 90c4-22 20-32 36-32s32 10 36 32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+            <span>Headshot space</span>
+            <span class="hero__portrait-hint">Add your photo here</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll-cue" aria-label="Scroll to About section">
+      <span class="hero__scroll-cue-line"></span>
+      <span class="hero__scroll-cue-text">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ============================= -->
+  <!-- 4. ABOUT -->
+  <!-- ============================= -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="section-head">
+        <span class="section-head__label">01 • About</span>
+        <h2 class="section-head__title">The story so far</h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__story reveal">
+          <p class="about__lede">Before I ever touched a CRM workflow, I was training for battles.</p>
+          <p>I'm a Computer Science Engineering student at Parul University, six months into my first real operations role, and honestly, most of what I lean on daily didn't come from a lecture hall. It came from years on a dance floor, competing in Krump and Hip Hop battles at a national level.</p>
+          <p>Dance doesn't forgive sloppiness. You rehearse, but the performance is live. You adapt in real time when something doesn't go as planned, and you get judged on execution, not intention. That's the same muscle I use now when a client's automation workflow misfires or a landing page needs to go live faster than planned.</p>
+          <p>At Patterns, I support a US based fund management client from start to finish: CRM automation in GoHighLevel, landing pages, Meta Ads, content, and social presence across six plus platforms. None of it is glamorous minute to minute. Most of it is checking whether an email triggers correctly, whether a page converts, whether an ad reaches the right audience. I've come to like that kind of work, systems that either function or don't, and figuring out why.</p>
+          <p>I won't tell you I'm an expert. Six months in, I'm still learning something new most weeks, a Python library, a GHL trick, a Power BI DAX formula, a new piece of choreography. What I can tell you is that I show up, pay attention, and finish what I start. Dance taught me that first.</p>
+        </div>
+
+        <aside class="about__panel reveal">
+          <div class="about__panel-card">
+            <span class="about__panel-label">Currently</span>
+            <p class="about__panel-value">Operations Executive at Patterns</p>
+          </div>
+          <div class="about__panel-card">
+            <span class="about__panel-label">Education</span>
+            <p class="about__panel-value">B.Tech, Computer Science Engineering<br />Parul University, 2022 to 2026</p>
+          </div>
+          <div class="about__panel-card">
+            <span class="about__panel-label">Based in</span>
+            <p class="about__panel-value">Vadodara, Gujarat, India</p>
+          </div>
+          <div class="about__panel-card about__panel-card--accent">
+            <span class="about__panel-label">Core throughline</span>
+            <p class="about__panel-value">Discipline and adaptability, forged on stage, applied to systems, campaigns, and code.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- 5. EXPERIENCE -->
+  <!-- ============================= -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__label">02 • Experience</span>
+        <h2 class="section-head__title">Where the work happens</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline__item reveal">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <span class="timeline__date">2022 to 2026 (expected)</span>
+            <h3 class="timeline__role">B.Tech, Computer Science Engineering</h3>
+            <p class="timeline__org">Parul University, Vadodara</p>
+            <p class="timeline__desc">Built the technical foundation, Python, SQL, data structures, that now underpins the automation and analytics side of my work.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__marker timeline__marker--active"></div>
+          <div class="timeline__content">
+            <span class="timeline__date">January 2026 to present</span>
+            <h3 class="timeline__role">Operations Executive, Patterns</h3>
+            <p class="timeline__org">Digital marketing agency, supporting a US based commercial fund management client (Arizona, USA)</p>
+            <ul class="timeline__list">
+              <li>Manage daily administrative operations, calendar coordination, email correspondence, and scheduling across time zones</li>
+              <li>Build and maintain CRM automation workflows in GoHighLevel, including email and SMS campaigns for lead nurture and engagement</li>
+              <li>Design and publish landing pages in GoHighLevel and WordPress (Elementor) to capture traffic and convert visitors</li>
+              <li>Plan and run Meta Ads campaigns for lead generation and brand visibility</li>
+              <li>Manage client presence across Instagram, Facebook, LinkedIn, Nextdoor, Alignable, and Eventbrite, coordinating outreach for webinars and events</li>
+              <li>Create marketing creatives and short form video content using Canva and CapCut</li>
+              <li>Own the client's social media and LinkedIn presence from end to end, maintaining consistent brand voice</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <span class="timeline__date">Ongoing</span>
+            <h3 class="timeline__role">Building and learning in public</h3>
+            <p class="timeline__desc">Continuing to ship personal data and automation projects alongside client work. See What I've Built and Projects below.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- 6. SKILLS -->
+  <!-- ============================= -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__label">03 • Skills</span>
+        <h2 class="section-head__title">Hands on, not theoretical</h2>
+        <p class="section-head__sub">Tools and areas I've worked with directly, through client work, personal projects, or both.</p>
+      </div>
+
+      <div class="skills__grid">
+        <div class="skill-card reveal">
+          <h3 class="skill-card__title">Marketing</h3>
+          <div class="skill-card__tags">
+            <span>Meta Ads (FB &amp; IG)</span><span>Lead Generation</span><span>Social Media Management</span><span>Multi Channel Content</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3 class="skill-card__title">Operations</h3>
+          <div class="skill-card__tags">
+            <span>Client Administration</span><span>Cross Time Zone Coordination</span><span>Cross Functional Coordination</span><span>Attention to Detail</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3 class="skill-card__title">Automation</h3>
+          <div class="skill-card__tags">
+            <span>GoHighLevel (GHL)</span><span>Email Campaigns</span><span>SMS Campaigns</span><span>Funnel Building</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3 class="skill-card__title">Analytics</h3>
+          <div class="skill-card__tags">
+            <span>Python (Pandas, NumPy)</span><span>SQL</span><span>Power BI (DAX)</span><span>MS Excel</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3 class="skill-card__title">Web Development</h3>
+          <div class="skill-card__tags">
+            <span>WordPress (Elementor)</span><span>GHL Website Builder</span><span>Landing Page Design</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3 class="skill-card__title">Content Creation</h3>
+          <div class="skill-card__tags">
+            <span>Canva</span><span>Poster &amp; Flyer Design</span><span>Social Creatives</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3 class="skill-card__title">Video Editing</h3>
+          <div class="skill-card__tags">
+            <span>CapCut</span><span>Short Form Video</span><span>Reels</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3 class="skill-card__title">AI Tools</h3>
+          <div class="skill-card__tags">
+            <span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>Perplexity</span><span>Grok</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- 7. WHAT I'VE BUILT -->
+  <!-- ============================= -->
+  <section class="built" id="built">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__label">04 • What I've Built</span>
+        <h2 class="section-head__title">Live client work</h2>
+        <p class="section-head__sub">Shipped for a US based fund management client during my time at Patterns.</p>
+      </div>
+
+      <div class="built__grid">
+        <a href="https://awesomeroi.us/401k/" target="_blank" rel="noopener noreferrer" class="built-card reveal">
+          <div class="built-card__top">
+            <span class="built-card__tag">WordPress • Elementor</span>
+            <span class="built-card__arrow">↗</span>
+          </div>
+          <h3 class="built-card__title">401(k) / Self Directed IRA Landing Page</h3>
+          <p class="built-card__desc">Landing page built to capture and qualify leads around self directed retirement investment offerings.</p>
+          <span class="built-card__link">awesomeroi.us/401k</span>
+        </a>
+
+        <a href="https://awesomeroi.us/1031-exchange/" target="_blank" rel="noopener noreferrer" class="built-card reveal">
+          <div class="built-card__top">
+            <span class="built-card__tag">WordPress • Elementor</span>
+            <span class="built-card__arrow">↗</span>
+          </div>
+          <h3 class="built-card__title">1031 Exchange Landing Page</h3>
+          <p class="built-card__desc">Conversion focused page explaining 1031 exchange offerings to prospective investors.</p>
+          <span class="built-card__link">awesomeroi.us/1031 exchange</span>
+        </a>
+
+        <a href="https://awesomeroi.us/offerings/" target="_blank" rel="noopener noreferrer" class="built-card reveal">
+          <div class="built-card__top">
+            <span class="built-card__tag">WordPress • Elementor</span>
+            <span class="built-card__arrow">↗</span>
+          </div>
+          <h3 class="built-card__title">Offerings Page</h3>
+          <p class="built-card__desc">Central hub presenting the client's full range of fund offerings to site visitors.</p>
+          <span class="built-card__link">awesomeroi.us/offerings</span>
+        </a>
+
+        <div class="built-card built-card--static reveal">
+          <div class="built-card__top">
+            <span class="built-card__tag">GoHighLevel</span>
+          </div>
+          <h3 class="built-card__title">CRM Automation Workflows</h3>
+          <p class="built-card__desc">End to end email and SMS nurture sequences in GoHighLevel, built to engage leads without manual follow up.</p>
+          <span class="built-card__link built-card__link--muted">Private client system</span>
+        </div>
+
+        <div class="built-card built-card--static reveal">
+          <div class="built-card__top">
+            <span class="built-card__tag">Meta Ads Manager</span>
+          </div>
+          <h3 class="built-card__title">Meta Ads Campaigns</h3>
+          <p class="built-card__desc">Planned and ran Facebook and Instagram ad campaigns for lead generation and brand visibility.</p>
+          <span class="built-card__link built-card__link--muted">Private client account</span>
+        </div>
+
+        <div class="built-card built-card--static reveal">
+          <div class="built-card__top">
+            <span class="built-card__tag">Canva • CapCut</span>
+          </div>
+          <h3 class="built-card__title">Content and Social Presence</h3>
+          <p class="built-card__desc">Marketing creatives, posters, flyers, and short form video across Instagram, Facebook, LinkedIn, Nextdoor, Alignable, and Eventbrite.</p>
+          <span class="built-card__link built-card__link--muted">Private client accounts</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- 8. PROJECTS -->
+  <!-- ============================= -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__label">05 • Projects</span>
+        <h2 class="section-head__title">Personal builds, on GitHub</h2>
+        <p class="section-head__sub">Self directed projects exploring data analysis, automation, and interfaces.</p>
+      </div>
+
+      <div class="projects__filters" role="tablist" aria-label="Filter projects by technology">
+        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+        <button class="filter-btn" data-filter="powerbi">Power BI</button>
+      </div>
+
+      <div class="projects__grid">
+        <article class="project-card reveal" data-tags="python">
+          <div class="project-card__top">
+            <span class="project-card__tag">Python • Tkinter</span>
+          </div>
+          <h3 class="project-card__title">Employee Management System</h3>
+          <p class="project-card__desc">Salary analysis and management system with exploratory analysis on 148K+ records, interactive visualizations, and a modern Tkinter GUI. Real time filtering, search, and full CRUD to analyze salary trends, departments, and payroll insights.</p>
+          <div class="project-card__tech">
+            <span>Python</span><span>Pandas</span><span>Tkinter</span>
+          </div>
+          <a href="https://github.com/VigneshSharma13072004/Employee-Management-System" target="_blank" rel="noopener noreferrer" class="project-card__link">
+            View on GitHub <span class="project-card__arrow">↗</span>
+          </a>
+        </article>
+
+        <article class="project-card reveal" data-tags="python">
+          <div class="project-card__top">
+            <span class="project-card__tag">Python • Jupyter</span>
+          </div>
+          <h3 class="project-card__title">Zepto Sales Data Analysis</h3>
+          <p class="project-card__desc">Analyzed a large retail dataset to evaluate product pricing, availability, and category performance across the Zepto catalog.</p>
+          <div class="project-card__tech">
+            <span>Pandas</span><span>Matplotlib</span><span>Seaborn</span>
+          </div>
+          <a href="https://github.com/VigneshSharma13072004/Retail-Product-Data-Analysis-on-Zepto-Dataset" target="_blank" rel="noopener noreferrer" class="project-card__link">
+            View on GitHub <span class="project-card__arrow">↗</span>
+          </a>
+        </article>
+
+        <article class="project-card reveal" data-tags="powerbi">
+          <div class="project-card__top">
+            <span class="project-card__tag">Power BI</span>
+          </div>
+          <h3 class="project-card__title">Amazon Sales Analysis Dashboard</h3>
+          <p class="project-card__desc">Interactive Power BI dashboard analyzing 89,000+ sales records with time based, category wise, and region wise KPIs.</p>
+          <div class="project-card__tech">
+            <span>Power BI</span><span>DAX</span>
+          </div>
+          <a href="https://github.com/VigneshSharma13072004/Amazon-Sales-Analysis" target="_blank" rel="noopener noreferrer" class="project-card__link">
+            View on GitHub <span class="project-card__arrow">↗</span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- 9. ACHIEVEMENTS -->
+  <!-- ============================= -->
+  <section class="achievements" id="achievements">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__label">06 • Achievements</span>
+        <h2 class="section-head__title">On stage, under pressure</h2>
+        <p class="section-head__sub">Competitive dance, where the discipline in everything above actually started.</p>
+      </div>
+
+      <!-- Dance photo gallery: replace src with your own files, e.g. assets/dance-1.jpg, assets/dance-2.jpg -->
+      <!-- Update the Instagram href below to your actual profile URL -->
+      <div class="dance-gallery reveal">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="dance-tile">
+          <img src="assets/dance-1.jpg" alt="Dance performance photo"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="dance-tile__placeholder">
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="dance-tile__icon">
+              <rect x="10" y="10" width="80" height="80" rx="12" stroke="currentColor" stroke-width="2.5" />
+              <circle cx="50" cy="50" r="16" stroke="currentColor" stroke-width="2.5" />
+              <circle cx="70" cy="30" r="3" fill="currentColor" />
+            </svg>
+            <span>Photo space</span>
+          </div>
+          <div class="dance-tile__overlay">
+            <span>View on Instagram ↗</span>
+          </div>
+        </a>
+
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="dance-tile">
+          <img src="assets/dance-2.jpg" alt="Dance performance photo"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="dance-tile__placeholder">
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="dance-tile__icon">
+              <rect x="10" y="10" width="80" height="80" rx="12" stroke="currentColor" stroke-width="2.5" />
+              <circle cx="50" cy="50" r="16" stroke="currentColor" stroke-width="2.5" />
+              <circle cx="70" cy="30" r="3" fill="currentColor" />
+            </svg>
+            <span>Photo space</span>
+          </div>
+          <div class="dance-tile__overlay">
+            <span>View on Instagram ↗</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="achievements__grid">
+        <div class="achieve-card achieve-card--highlight reveal">
+          <span class="achieve-card__year">2025</span>
+          <h3 class="achieve-card__title">Selected Contestant, Hip Hop India</h3>
+          <p class="achieve-card__desc">Chosen through a nationwide selection process for a leading OTT reality dance show, judged by Remo D'Souza and Malaika Arora.</p>
+        </div>
+        <div class="achieve-card reveal">
+          <span class="achieve-card__year">2025</span>
+          <h3 class="achieve-card__title">Runner Up, Krump Shetra</h3>
+          <p class="achieve-card__desc">Secured second place in a national level Krump championship.</p>
+        </div>
+        <div class="achieve-card reveal">
+          <span class="achieve-card__year">2024</span>
+          <h3 class="achieve-card__title">Runner Up, Indian Krump Festival</h3>
+          <p class="achieve-card__desc">Achieved second position in a prestigious national Krump competition.</p>
+        </div>
+        <div class="achieve-card reveal">
+          <span class="achieve-card__year">2023</span>
+          <h3 class="achieve-card__title">Winner, Dhoom Fest</h3>
+          <p class="achieve-card__desc">Won first place at Parul University's major cultural festival.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- 10. CERTIFICATIONS -->
+  <!-- ============================= -->
+  <section class="certifications" id="certifications">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__label">07 • Certifications</span>
+        <h2 class="section-head__title">Formal training, applied</h2>
+      </div>
+
+      <div class="cert__grid">
+        <div class="cert-card reveal">
+          <h3 class="cert-card__title">Data Analysis with Python</h3>
+          <p class="cert-card__org">Skillexo by Statmodeller</p>
+          <p class="cert-card__desc">Data cleaning, transformation, analysis, and visualization.</p>
+        </div>
+        <div class="cert-card reveal">
+          <h3 class="cert-card__title">Python Training</h3>
+          <p class="cert-card__org">4 month program</p>
+          <p class="cert-card__desc">Python fundamentals, scripting, and basic automation.</p>
+        </div>
+        <div class="cert-card reveal">
+          <h3 class="cert-card__title">Power BI Certification</h3>
+          <p class="cert-card__desc">Data modeling, relationships, DAX basics, and interactive dashboards.</p>
+        </div>
+        <div class="cert-card reveal">
+          <h3 class="cert-card__title">MS Excel Certification</h3>
+          <p class="cert-card__desc">Formulas, pivot tables, charts, and basic dashboards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- 11. CONTACT -->
+  <!-- ============================= -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__inner reveal">
+        <span class="section-head__label">08 • Contact</span>
+        <h2 class="contact__title">Let's build something.</h2>
+        <p class="contact__sub">Open to operations, marketing systems, and automation roles, and always happy to talk through a project.</p>
+
+        <div class="contact__links">
+          <a href="mailto:vignesh81181@gmail.com" class="contact-link">
+            <span class="contact-link__label">Email</span>
+            <span class="contact-link__value">vignesh81181@gmail.com</span>
+          </a>
+          <a href="https://www.linkedin.com/in/vighnesh-sharma-087878272/" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <span class="contact-link__label">LinkedIn</span>
+            <span class="contact-link__value">/in/vighnesh sharma 087878272 ↗</span>
+          </a>
+          <a href="https://github.com/VigneshSharma13072004" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <span class="contact-link__label">GitHub</span>
+            <span class="contact-link__value">@VigneshSharma13072004 ↗</span>
+          </a>
+        </div>
+
+        <a href="assets/Vighnesh_Sharma_Resume.pdf" class="btn btn--primary contact__resume-btn" download>Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ============================= -->
+  <!-- 12. FOOTER -->
+  <!-- ============================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/wordmark-white-nav.png" alt="RAW" class="footer__logo" width="110" height="35" />
+        <p class="footer__tagline">Marketing Systems • Operations • Creative Thinking</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer__copy">© <span id="footerYear"></span> Vighnesh Sharma. Built with HTML, CSS and JS.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
